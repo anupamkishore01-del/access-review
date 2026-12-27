@@ -1,0 +1,5 @@
+include requirements.txt config.example.toml
+include .streamlit/config.toml
+recursive-include fixtures *.csv *.json
+recursive-include docs *.md *.csv *.txt *.png
+

@@ -1,0 +1,2 @@
+identity,permission,approver,starts,expires,reason
+campus-mover,lab.inventory.read,campus-sponsor,2026-01-15T00:00:00Z,2026-02-01T00:00:00Z,Complete the lab inventory handoff after moving to the library

@@ -1,0 +1,6 @@
+rule,department,status,episode_age_days
+AR-01,student-services,continuing,12
+AR-02,library,new,0
+AR-03,student-services,new,0
+AR-04,student-services,continuing,12
+AR-05,finance,continuing,12

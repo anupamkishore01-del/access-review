@@ -1,0 +1,3 @@
+database = ".local/ledger.sqlite3"
+actor = "reviewer-demo"
+

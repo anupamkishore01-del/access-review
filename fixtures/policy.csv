@@ -1,0 +1,6 @@
+role,permission
+lab-assistant,lab.inventory.read
+library-assistant,library.catalog.edit
+student-assistant,student.queue.read
+pay-operator,payment.create
+pay-operator,payment.approve

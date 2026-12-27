@@ -1,0 +1,6 @@
+identity,department,starts,ends,status,can_approve
+campus-mover,library,2025-08-01T00:00:00Z,,employed,no
+campus-sponsor,laboratory,2025-08-01T00:00:00Z,,employed,yes
+campus-alum,student-services,2025-08-01T00:00:00Z,2026-01-10T00:00:00Z,departed,no
+campus-pay,finance,2025-08-01T00:00:00Z,,employed,no
+campus-desk,student-services,2025-08-01T00:00:00Z,,employed,no

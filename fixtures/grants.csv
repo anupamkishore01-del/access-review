@@ -1,0 +1,7 @@
+identity,permission,owner,starts,expires
+campus-mover,lab.inventory.read,campus-sponsor,2025-08-01T00:00:00Z,
+campus-mover,library.catalog.edit,campus-sponsor,2026-01-15T00:00:00Z,
+campus-alum,student.queue.read,campus-sponsor,2025-08-01T00:00:00Z,
+campus-pay,payment.create,campus-sponsor,2025-08-01T00:00:00Z,
+campus-pay,payment.approve,campus-sponsor,2025-08-01T00:00:00Z,
+campus-desk,student.queue.read,retired-owner,2025-08-01T00:00:00Z,2026-02-01T00:00:00Z

@@ -1,0 +1,6 @@
+identity,department,role,starts,ends
+campus-mover,laboratory,lab-assistant,2025-08-01T00:00:00Z,2026-01-15T00:00:00Z
+campus-mover,library,library-assistant,2026-01-15T00:00:00Z,
+campus-alum,student-services,student-assistant,2025-08-01T00:00:00Z,2026-01-10T00:00:00Z
+campus-pay,finance,pay-operator,2025-08-01T00:00:00Z,
+campus-desk,student-services,student-assistant,2025-08-01T00:00:00Z,

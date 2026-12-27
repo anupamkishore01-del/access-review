@@ -1,0 +1,20 @@
+{
+  "before": [
+    ["AR-01", "campus-alum", "student.queue.read", 4],
+    ["AR-04", "campus-desk", "student.queue.read", 7],
+    ["AR-05", "campus-pay", "payment-duty-pair", 6]
+  ],
+  "at_expiry": [
+    ["AR-01", "campus-alum", "student.queue.read", 4],
+    ["AR-02", "campus-mover", "lab.inventory.read", 2],
+    ["AR-03", "campus-desk", "student.queue.read", 7],
+    ["AR-04", "campus-desk", "student.queue.read", 7],
+    ["AR-05", "campus-pay", "payment-duty-pair", 6]
+  ],
+  "large_at_expiry": {
+    "staff": 485,
+    "observed_grants": 486,
+    "findings": {"AR-01": 1, "AR-02": 1, "AR-03": 1, "AR-04": 13, "AR-05": 1}
+  }
+}
+
